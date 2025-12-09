@@ -1,0 +1,306 @@
+[
+  {
+    "id": "f3a4c6e4-2bd9-4a72-9e2c-980fce01a301",
+    "category": "food",
+    "name": "Nasi goreng ayam",
+    "price": 15000
+  },
+  {
+    "id": "cb6d40db-22c7-4f13-915d-90a6aa8424cf",
+    "category": "food",
+    "name": "Nasi goreng sosis",
+    "price": 15000
+  },
+  {
+    "id": "b8b0ca78-d87f-44af-b954-cf464afa56b2",
+    "category": "food",
+    "name": "Nasi goreng bakso",
+    "price": 15000
+  },
+  {
+    "id": "da2cd4c2-74ce-4f23-9e46-2da4ec5c452e",
+    "category": "food",
+    "name": "Nasi goreng ikan asin",
+    "price": 15000
+  },
+  {
+    "id": "6c25287e-9967-4f2f-86af-c6f5a9c46b3b",
+    "category": "food",
+    "name": "Nasi goreng hongkong",
+    "price": 17000
+  },
+  {
+    "id": "0eae1f58-6630-46b4-ac8f-a58e4caef48f",
+    "category": "food",
+    "name": "Nasi goreng spesial",
+    "price": 25000
+  },
+  {
+    "id": "a118d0a3-1dd0-4cf6-a2ea-d9b69aa9af33",
+    "category": "food",
+    "name": "Nasi goreng seafood",
+    "price": 22000
+  },
+
+  {
+    "id": "d17b5de8-d3b0-43ac-a88a-0571db7cb5d7",
+    "category": "food",
+    "name": "Mie goreng ayam",
+    "price": 15000
+  },
+  {
+    "id": "23d994f4-4842-46e2-885c-e17d867e482a",
+    "category": "food",
+    "name": "Mie goreng sosis",
+    "price": 15000
+  },
+  {
+    "id": "35620d19-7409-4da6-8e95-dda3ae1f92d0",
+    "category": "food",
+    "name": "Mie goreng bakso",
+    "price": 15000
+  },
+  {
+    "id": "2deae4c6-98c2-4d7a-bb7a-62c0eb3cbf52",
+    "category": "food",
+    "name": "Mie goreng spesial",
+    "price": 25000
+  },
+  {
+    "id": "0835a90a-a463-466c-83cf-a17db263b40a",
+    "category": "food",
+    "name": "Mie goreng seafood",
+    "price": 22000
+  },
+
+  {
+    "id": "60745178-cbd0-4c27-aeb4-3e33f83324c0",
+    "category": "food",
+    "name": "Bihun goreng ayam",
+    "price": 15000
+  },
+  {
+    "id": "bc3c780d-03b8-405a-bc61-28eaa915ce76",
+    "category": "food",
+    "name": "Bihun goreng sosis",
+    "price": 15000
+  },
+  {
+    "id": "2c3db0b7-b8e8-4b53-93b2-e537054bd8a3",
+    "category": "food",
+    "name": "Bihun goreng bakso",
+    "price": 15000
+  },
+  {
+    "id": "94d7623d-73dd-43f6-b318-f4025cbe5e13",
+    "category": "food",
+    "name": "Bihun goreng spesial",
+    "price": 25000
+  },
+  {
+    "id": "f7f7b1ba-3554-4a9f-a60a-5635cb3ae20d",
+    "category": "food",
+    "name": "Bihun goreng seafood",
+    "price": 22000
+  },
+
+  {
+    "id": "1dc7c460-375f-43d1-8d16-0f071d2ef434",
+    "category": "food",
+    "name": "Kwetiau ayam",
+    "price": 15000
+  },
+  {
+    "id": "c909cd8e-a172-4bc5-8995-c865dccdab23",
+    "category": "food",
+    "name": "Kwetiau sosis",
+    "price": 17000
+  },
+  {
+    "id": "e7aa81e5-96be-4a63-94bb-ef306cf6a56e",
+    "category": "food",
+    "name": "Kwetiau bakso",
+    "price": 17000
+  },
+  {
+    "id": "35477552-e613-45c1-82c9-1a8036b3c2f3",
+    "category": "food",
+    "name": "Kwetiau spesial",
+    "price": 25000
+  },
+  {
+    "id": "46dfebd1-406e-4ef0-a6ab-490aa6f0c3be",
+    "category": "food",
+    "name": "Kwetiau seafood",
+    "price": 22000
+  },
+
+  {
+    "id": "b4c90db5-9bdb-4a15-8f7d-ebff951717ef",
+    "category": "food",
+    "name": "Telor ceplok",
+    "price": 3000
+  },
+  {
+    "id": "7a928c1f-bda5-4ac0-bbb3-b510eae9e0ac",
+    "category": "food",
+    "name": "Sosis",
+    "price": 3000
+  },
+  {
+    "id": "e2a4f841-2a60-45be-b121-93a2bbef3743",
+    "category": "food",
+    "name": "Bakso",
+    "price": 3000
+  },
+
+  {
+    "id": "ad71fdb9-fe54-4128-9f4f-43ba0c06d94f",
+    "category": "food",
+    "name": "Ayam asam manis",
+    "price": 20000
+  },
+  {
+    "id": "3c6d8cb7-20e5-4ce1-bc41-a54a188943c2",
+    "category": "food",
+    "name": "Ayam mentega",
+    "price": 20000
+  },
+  {
+    "id": "f322a15f-f3f7-4e2d-a023-f44813228524",
+    "category": "food",
+    "name": "Ayam saos padang",
+    "price": 20000
+  },
+  {
+    "id": "43c8c164-c95c-420b-8451-f7d54db6838b",
+    "category": "food",
+    "name": "Ayam cabe garam",
+    "price": 20000
+  },
+
+  {
+    "id": "d70714bb-71a6-4f5d-bea4-125503ef6f7a",
+    "category": "food",
+    "name": "Udang asam manis",
+    "price": 23000
+  },
+  {
+    "id": "baf0745a-cd07-467f-b4e7-9e112d7042ce",
+    "category": "food",
+    "name": "Udang mentega",
+    "price": 23000
+  },
+  {
+    "id": "0f1b51b5-d24d-4b53-a5f2-e520222c28b0",
+    "category": "food",
+    "name": "Udang saos padang",
+    "price": 23000
+  },
+  {
+    "id": "6f972985-6241-463e-b518-65ee05e2f72b",
+    "category": "food",
+    "name": "Udang goreng tepung",
+    "price": 23000
+  },
+
+  {
+    "id": "1fb0af44-9d32-4c66-8f76-b7bb0acc5d77",
+    "category": "food",
+    "name": "Cumi asam manis",
+    "price": 23000
+  },
+  {
+    "id": "d3c3e7c5-a9d5-42b4-a259-423ee98d2e71",
+    "category": "food",
+    "name": "Cumi mentega",
+    "price": 23000
+  },
+  {
+    "id": "a8912fd9-59b1-4ce7-bf79-b8908fe8a4b6",
+    "category": "food",
+    "name": "Cumi saos padang",
+    "price": 23000
+  },
+  {
+    "id": "09c8c581-2877-4e9e-8351-ad530d82f979",
+    "category": "food",
+    "name": "Cumi goreng tepung",
+    "price": 23000
+  },
+
+  {
+    "id": "27ddb836-87bb-4961-9aac-88b0f8fc32c5",
+    "category": "food",
+    "name": "Cap cay ayam",
+    "price": 17000
+  },
+  {
+    "id": "ce332933-fb4f-4178-a349-3cb3e58066b2",
+    "category": "food",
+    "name": "Cap cay seafood",
+    "price": 25000
+  },
+  {
+    "id": "2fe4efb5-b6be-4d07-bcee-2d6b487a7cd5",
+    "category": "food",
+    "name": "Sapo tahu / tofu",
+    "price": 18000
+  },
+
+  {
+    "id": "d50c12bb-6b42-47aa-8d0f-64c63b4a40ce",
+    "category": "food",
+    "name": "Fuyung Hai ayam",
+    "price": 15000
+  },
+  {
+    "id": "55d9ac74-114a-45f4-ba7f-f5ef29ed25af",
+    "category": "food",
+    "name": "Fuyung Hai udang",
+    "price": 18000
+  },
+  {
+    "id": "7db4d5eb-006d-49cc-96c0-2bb7ad63154d",
+    "category": "food",
+    "name": "Nasi putih",
+    "price": 5000
+  },
+
+  {
+    "id": "a774b575-76d0-4ccc-8d1a-713ffaa14d92",
+    "category": "drink",
+    "name": "Es jeruk",
+    "price": 5000
+  },
+  {
+    "id": "964a38c1-da33-41aa-9f28-dcac65296128",
+    "category": "drink",
+    "name": "Es teh",
+    "price": 4000
+  },
+  {
+    "id": "7b3fdb18-eed6-494d-93e3-d4ab5572c9cc",
+    "category": "drink",
+    "name": "Es temulawak",
+    "price": 5000
+  },
+  {
+    "id": "271cd416-9a33-4de4-a0e8-6475bc2df96f",
+    "category": "drink",
+    "name": "Jeruk panas",
+    "price": 5000
+  },
+  {
+    "id": "309b1ad3-8b95-46ef-a2c7-77b0c0a56328",
+    "category": "drink",
+    "name": "Teh panas",
+    "price": 4000
+  },
+  {
+    "id": "cd98422c-bb07-46b0-a2c6-72cf89eac2b7",
+    "category": "drink",
+    "name": "Air mineral",
+    "price": 5000
+  }
+]

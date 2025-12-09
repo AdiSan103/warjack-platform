@@ -1,0 +1,17 @@
+orders/
+  {orderId}/
+    name:
+    password:
+
+order_deposit/
+  {orderDepositId}/
+    name:
+    is_open:
+    items: [
+      { id, name, price, qty },
+      ...
+    ]
+    order_id: id
+    type_order : 1 (individu) | 2 (groups)
+    total_users: number
+    note: string
